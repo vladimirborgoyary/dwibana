@@ -1,4 +1,4 @@
-**[⬇ Download the full report (dwibana.pdf)](https://github.com/vladimirborgoyary/dwibana/raw/main/dwibana.pdf)**
+# [⬇ Download the full report (dwibana.pdf)](https://github.com/vladimirborgoyary/dwibana/raw/main/dwibana.pdf)
 
 # Dwijing Festival 2026 website
 
