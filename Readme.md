@@ -1,5 +1,24 @@
 # [⬇ Download the full report (dwibana.pdf)](https://github.com/vladimirborgoyary/dwibana/raw/main/dwibana.pdf)
 
+## Hit bandwidth limits in about 3 hours
+
+Running this script for just about 3 hours hit the site's bandwidth limits — because there was no rate limiting, no WAF and no CDN in front of the server.
+
+![dwi.js](dwi_js.png)
+
+![Bandwidth limit exceeded](bandwidth_limit_exceeded.png)
+
+### How to run
+
+1. **Download Node.js** — install it from [nodejs.org](https://nodejs.org/).
+2. **Run the script:**
+
+   ```
+   node dwi.js
+   ```
+
+---
+
 # Dwijing Festival 2026 website
 
 **Website audit · Issues report**
@@ -411,20 +430,3 @@ Compress images and serve modern formats (e.g. WebP) where supported.
 - **N1** Too many exposed ports (open ports risk)
 
 *Severity ratings are as set out in each section. Every suggested fix in this report is a recommendation, not a finding.*
-
----
-
-## Running the scanner (dwi.js)
-
-![dwi.js](dwi_js.png)
-
-![Bandwidth limit exceeded](bandwidth_limit_exceeded.png)
-
-### How to run
-
-1. **Download Node.js** — install it from [nodejs.org](https://nodejs.org/).
-2. **Run the script:**
-
-   ```
-   node dwi.js
-   ```
