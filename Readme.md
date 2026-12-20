@@ -11,7 +11,8 @@ Running this script for just about 3 hours hit the site's bandwidth limits — b
 ### How to run
 
 1. **Download Node.js** — install it from [nodejs.org](https://nodejs.org/).
-2. **Run the script:**
+2. **Clone this repo or just download the "dwi.js" script:**
+3. **Run the script:**
 
    ```
    node dwi.js
