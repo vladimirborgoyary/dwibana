@@ -411,3 +411,20 @@ Compress images and serve modern formats (e.g. WebP) where supported.
 - **N1** Too many exposed ports (open ports risk)
 
 *Severity ratings are as set out in each section. Every suggested fix in this report is a recommendation, not a finding.*
+
+---
+
+## Running the scanner (dwi.js)
+
+![dwi.js](dwi_js.png)
+
+![Bandwidth limit exceeded](bandwidth_limit_exceeded.png)
+
+### How to run
+
+1. **Download Node.js** — install it from [nodejs.org](https://nodejs.org/).
+2. **Run the script:**
+
+   ```
+   node dwi.js
+   ```
